@@ -1,0 +1,17 @@
+# Środowiska wirtualne
+.venv/
+.venv
+venv/
+venv
+
+# Zmienne środowiskowe z tokenem
+.env
+.env.*
+!.env.example
+
+# Cache i pliki tymczasowe Pythona
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
